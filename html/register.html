@@ -3,31 +3,42 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Demonstração visual de criação de conta de e-mail.">
-  <title>Criar conta | G-mail</title>
+  <title>Criar conta</title>
   <link rel="stylesheet" href="../css/reg.css">
   <script src="../js/demo.js" defer></script>
 </head>
 <body>
-  <h1 id="desc">Criar conta</h1>
-  <h3>Experimenta o formulário de registo demonstrativo.</h3>
-  <form id="register-form" data-demo="register">
-    <p class="notice">Protótipo estático: os dados não são enviados nem guardados. Não introduzas informação real.</p>
-    <label for="first-name">Nome</label>
-    <input id="first-name" type="text" required placeholder="Nome" maxlength="60" autocomplete="off">
-    <label for="last-name">Apelido</label>
-    <input id="last-name" type="text" required placeholder="Apelido" maxlength="60" autocomplete="off">
-    <label for="register-email">Endereço de e-mail</label>
-    <input id="register-email" type="email" required placeholder="nome@exemplo.com" maxlength="254" autocomplete="off">
-    <label for="phone">Telefone</label>
-    <input id="phone" type="tel" required placeholder="+244 9XX XXX XXX" maxlength="20" autocomplete="off">
-    <label for="new-password">Palavra-passe</label>
-    <input id="new-password" type="password" required placeholder="Palavra-passe" maxlength="128" autocomplete="new-password">
-    <label for="confirm-password">Confirmar palavra-passe</label>
-    <input id="confirm-password" type="password" required placeholder="Repete a palavra-passe" maxlength="128" autocomplete="new-password">
-    <button type="submit" class="action-button">Validar registo</button>
-    <p id="register-feedback" class="feedback" role="status" aria-live="polite"></p>
-    <p>Já tens uma conta? <a href="../index.html">Entrar</a></p>
-  </form>
+  <main class="page">
+    <h1 id="desc">Criar conta</h1>
+    <h3>Preenche os campos para experimentar o formulário.</h3>
+
+    <form id="register-form" data-demo="register">
+      <p class="notice">Demonstração visual. Os dados não são enviados nem guardados. Não introduzas informação real.</p>
+
+      <label for="first-name">Nome</label>
+      <input id="first-name" type="text" required placeholder="Nome" maxlength="60" autocomplete="off">
+
+      <label for="last-name">Sobrenome</label>
+      <input id="last-name" type="text" required placeholder="Sobrenome" maxlength="60" autocomplete="off">
+
+      <label for="register-email">Email</label>
+      <input id="register-email" type="email" required placeholder="Email" maxlength="254" autocomplete="off">
+
+      <label for="phone">Telefone</label>
+      <input id="phone" type="tel" required placeholder="Telefone" maxlength="20" autocomplete="off">
+
+      <label for="new-password">Senha</label>
+      <input id="new-password" type="password" required placeholder="Senha" maxlength="128" autocomplete="new-password">
+
+      <label for="confirm-password">Repete a senha</label>
+      <input id="confirm-password" type="password" required placeholder="Repete a senha" maxlength="128" autocomplete="new-password">
+
+      <div class="actions">
+        <button type="submit" id="btn">Criar Conta</button>
+        <a class="button-link" href="../index.html">Entrar</a>
+      </div>
+      <p id="register-feedback" class="feedback" role="status" aria-live="polite"></p>
+    </form>
+  </main>
 </body>
 </html>
