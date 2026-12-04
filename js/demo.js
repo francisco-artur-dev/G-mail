@@ -1,28 +1,34 @@
 (() => {
-  const loginForm = document.querySelector('[data-demo="login"]');
-  const registerForm = document.querySelector('[data-demo="register"]');
+  const loginForm = document.getElementById("login-form");
+  const registerForm = document.getElementById("register-form");
+
   if (loginForm) {
     const feedback = document.getElementById("login-feedback");
     loginForm.addEventListener("submit", (event) => {
       event.preventDefault();
+      feedback.textContent = "";
       if (!loginForm.reportValidity()) return;
-      feedback.textContent = "Demonstração: a autenticação não está implementada. Nenhum dado foi enviado.";
+      feedback.textContent = "O formulário está válido. A autenticação real não está disponível nesta demonstração.";
     });
   }
+
   if (registerForm) {
     const feedback = document.getElementById("register-feedback");
     const password = document.getElementById("new-password");
     const confirmation = document.getElementById("confirm-password");
+
     registerForm.addEventListener("submit", (event) => {
       event.preventDefault();
       feedback.textContent = "";
       if (!registerForm.reportValidity()) return;
+
       if (password.value !== confirmation.value) {
         feedback.textContent = "As palavras-passe não coincidem. Verifica os dois campos.";
         confirmation.focus();
         return;
       }
-      feedback.textContent = "Demonstração: os campos foram validados localmente. A conta não foi criada e nenhum dado foi enviado.";
+
+      feedback.textContent = "Os campos foram validados. A criação de conta real não está disponível nesta demonstração.";
     });
   }
 })();

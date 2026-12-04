@@ -3,23 +3,27 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Demonstração visual de um formulário de acesso a e-mail.">
-  <title>G-mail | Demonstração</title>
+  <title>G-mail</title>
   <link rel="stylesheet" href="css/log.css">
   <script src="js/demo.js" defer></script>
 </head>
 <body>
-  <h1 id="desc">Configurar e-mail</h1>
-  <h3>Uma demonstração visual de acesso a uma conta.</h3>
-  <form id="login-form" data-demo="login">
-    <p class="notice">Protótipo estático: não existe autenticação nem armazenamento. Não utilizes credenciais reais.</p>
-    <label for="email">Endereço de e-mail</label>
-    <input id="email" type="email" required placeholder="nome@exemplo.com" maxlength="254" autocomplete="off">
-    <label for="password">Palavra-passe</label>
-    <input id="password" type="password" required placeholder="Palavra-passe" maxlength="128" autocomplete="off">
-    <button type="submit" class="action-button">Entrar</button>
-    <p id="login-feedback" class="feedback" role="status" aria-live="polite"></p>
-    <p>Não tens uma conta? <a href="html/register.html">Criar conta</a></p>
-  </form>
+  <main class="page">
+    <h1 id="desc">Set Up Email</h1>
+    <h3>Configure Email for most accounts in a few steps.</h3>
+
+    <form id="login-form" data-demo="login">
+      <p class="notice">Demonstração visual. A autenticação não está ligada a um servidor; não uses uma palavra-passe real.</p>
+      <label for="email">Email address</label>
+      <input id="email" type="email" required placeholder="Email address" maxlength="254" autocomplete="off">
+
+      <label for="password">Password</label>
+      <input id="password" type="password" required placeholder="Password" maxlength="128" autocomplete="off">
+
+      <button type="submit" id="btn">Entrar</button>
+      <p id="login-feedback" class="feedback" role="status" aria-live="polite"></p>
+      <p>Não tens uma conta? <a href="html/register.html">Criar Conta</a></p>
+    </form>
+  </main>
 </body>
 </html>
