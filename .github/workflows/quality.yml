@@ -1,0 +1,19 @@
+name: Frontend quality
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check JavaScript syntax
+        run: node --check js/demo.js
+      - name: Check required files and asset references
+        run: test -f index.html && test -f html/register.html && test -f css/log.css && test -f css/reg.css && grep -q 'js/demo.js' index.html && grep -q '../js/demo.js' html/register.html
