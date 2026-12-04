@@ -98,3 +98,9 @@ input[type="text"] { /* Adicione input type="text" se tiver um campo de nome no 
         font-size: 1em; /* Garante que o texto não fique muito pequeno */
     }
 }
+
+.notice{max-width:100%;padding:10px 12px;background:#eef5ff;border-radius:6px;color:#294b78;font-size:.85rem;line-height:1.45}
+.feedback{min-height:1.5em;color:#225b3a;font-size:.88rem;line-height:1.45}
+.action-button{cursor:pointer;color:#102a1b;background:#228049;border:0;border-radius:4px;padding:10px 16px;font-weight:700}
+.action-button:hover{color:#fff;background:#3ae67b;transition:background-color .2s}
+form label{display:block;font-size:.9rem;font-weight:600;margin:5px 0}
